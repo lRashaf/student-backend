@@ -14,6 +14,7 @@ class StudentServiceTest {
 
     @Test
     void testAddStudent() {
+
         StudentRepository repo = mock(StudentRepository.class);
         StudentService service = new StudentService(repo);
 
